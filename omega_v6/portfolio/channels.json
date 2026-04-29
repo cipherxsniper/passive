@@ -1,0 +1,22 @@
+{
+  "channels": [
+    {
+      "id": "channel_1",
+      "niche": "money_psychology",
+      "budget": 1.0,
+      "performance_score": 1.0
+    },
+    {
+      "id": "channel_2",
+      "niche": "relationship_drama",
+      "budget": 1.0,
+      "performance_score": 1.0
+    },
+    {
+      "id": "channel_3",
+      "niche": "confession_stories",
+      "budget": 1.0,
+      "performance_score": 1.0
+    }
+  ]
+}

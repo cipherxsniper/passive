@@ -1,0 +1,10 @@
+Return ONLY valid JSON:
+
+{
+  "title": "",
+  "hook": "",
+  "story": "",
+  "ending": ""
+}
+
+No markdown. No labels. No extra text.

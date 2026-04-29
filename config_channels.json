@@ -1,0 +1,54 @@
+{
+  "channels": [
+    {
+      "name": "story_reddit_1",
+      "niche": "betrayal_stories",
+      "upload": true
+    },
+    {
+      "name": "story_reddit_2",
+      "niche": "relationship_drama",
+      "upload": true
+    },
+    {
+      "name": "money_tips_ai",
+      "niche": "finance_stories",
+      "upload": true
+    },
+    {
+      "name": "dark_confessions",
+      "niche": "confession_stories",
+      "upload": true
+    },
+    {
+      "name": "viral_ai_shorts",
+      "niche": "ai_generated_viral",
+      "upload": true
+    },
+    {
+      "name": "life_shock_stories",
+      "niche": "shock_value",
+      "upload": true
+    },
+    {
+      "name": "reddit_truths",
+      "niche": "reddit_best",
+      "upload": true
+    },
+    {
+      "name": "emotional_stories",
+      "niche": "emotional",
+      "upload": true
+    },
+    {
+      "name": "story_ai_farm",
+      "niche": "ai_storytelling",
+      "upload": true
+    },
+    {
+      "name": "shorts_lab",
+      "niche": "experimental",
+      "upload": true
+    }
+  ]
+}

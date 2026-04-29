@@ -1,0 +1,19 @@
+{
+  "reddit": {
+    "subreddits": ["AskReddit", "stories", "TrueOffMyChest"],
+    "limit": 10
+  },
+  "video": {
+    "max_duration_sec": 55,
+    "resolution": "1080x1920",
+    "format": "mp4"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "en-US-GuyNeural"
+  },
+  "upload": {
+    "platform": "youtube",
+    "auto_upload": false
+  }
+}

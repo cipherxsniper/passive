@@ -1,0 +1,18 @@
+{
+  "llm": {
+    "provider": "ollama",
+    "model": "llama3"
+  },
+  "reddit": {
+    "subreddits": ["AskReddit", "stories", "TrueOffMyChest"],
+    "limit": 15
+  },
+  "pexels": {
+    "enabled": true,
+    "query_mode": "auto"
+  },
+  "youtube": {
+    "upload": false
+  },
+  "viral_threshold": 0.72
+}

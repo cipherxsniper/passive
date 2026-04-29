@@ -1,0 +1,23 @@
+# Secrets
+.env
+client_secret.json
+omega_v3/youtube_creds.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs / runtime
+*.log
+*.rdb
+
+# Generated content
+frames/
+media/
+assets/audio/
+assets/video/
+
+# Temp
+temp_*
+*.mp4
+*.mp3
